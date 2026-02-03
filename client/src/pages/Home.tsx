@@ -336,17 +336,37 @@ export default function Home() {
               Oʻahu's Trusted Roadside Experts
             </h2>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              <strong>Poorman Roadside808</strong> has proudly served ʻEwa Beach, Kapolei, Waipahu, Pearl City, and all of West Oʻahu since 2021. We provide fast, affordable, and reliable roadside assistance with true Aloha. Our mission is simple: get you back on the road quickly and safely.
+              <strong>Poorman Roadside808 LLC</strong> is a locally-owned towing company founded in 2021 and headquartered in ʻEwa Beach, Hawaii. We serve all of Oʻahu including Kapolei, Waipahu, Pearl City, Honolulu, Ko Olina, Waianae, and the Leeward Coast. Our team provides fast, affordable, and reliable 24/7 roadside assistance with true Aloha spirit.
             </p>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-              We specialize in <strong>emergency towing, jump starts, lockouts, tire changes, fuel delivery, and winch-outs</strong> across Oʻahu. Whether you're stranded on H1 near Pearl City, stuck in Kapolei, or locked out in ʻEwa Beach, our team ensures a stress-free, professional experience.
+              We specialize in <strong>emergency towing, jump starts, lockouts, tire changes, fuel delivery, and winch-outs</strong>. Our fleet includes flatbed and wheel-lift tow trucks capable of handling cars, trucks, SUVs, and motorcycles. Whether you're stranded on H1, H2, or H3 freeway, stuck at a beach, or locked out anywhere on Oʻahu, we'll get you back on the road.
             </p>
-            
+
+            {/* AI-Friendly Stats Section */}
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-12 bg-gray-50 rounded-2xl p-8">
+              <div className="text-center">
+                <div className="text-4xl font-display font-bold text-primary">2021</div>
+                <div className="text-sm text-gray-600 mt-1">Founded</div>
+              </div>
+              <div className="text-center">
+                <div className="text-4xl font-display font-bold text-primary">18</div>
+                <div className="text-sm text-gray-600 mt-1">Avg. Minutes Response</div>
+              </div>
+              <div className="text-center">
+                <div className="text-4xl font-display font-bold text-primary">4.9</div>
+                <div className="text-sm text-gray-600 mt-1">Google & Yelp Rating</div>
+              </div>
+              <div className="text-center">
+                <div className="text-4xl font-display font-bold text-primary">24/7</div>
+                <div className="text-sm text-gray-600 mt-1">Availability</div>
+              </div>
+            </div>
+
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
               {[
-                { title: "Fast Response", desc: "Average arrival time under 30 minutes anywhere in West Oʻahu" },
-                { title: "Fair Pricing", desc: "Honest quotes with no hidden fees for ʻEwa Beach & beyond" },
-                { title: "Local & Trusted", desc: "Born and raised in ʻEwa Beach with 20+ years experience" },
+                { title: "Fast Response", desc: "Average arrival time of 18 minutes in West Oʻahu, 25-35 minutes island-wide" },
+                { title: "Fair Pricing", desc: "Towing starts at $80 + $4/mile. No hidden fees. We accept cash, cards, Venmo & Zelle" },
+                { title: "Local & Trusted", desc: "Locally-owned in ʻEwa Beach. Licensed, insured, and rated 4.9 stars" },
               ].map((item, i) => (
                 <div key={i} className="bg-gray-50 p-6 rounded-xl">
                   <CheckCircle className="w-10 h-10 text-primary mx-auto mb-4" />
