@@ -7,17 +7,17 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import { motion } from "framer-motion";
-import logo from "@assets/6F0F8467-3489-4ACA-B20E-9ED6CAEEC4E7_1769579083284.png";
-import heroLogo from "@assets/6F0F8467-3489-4ACA-B20E-9ED6CAEEC4E7_1769579083284.png";
-import logoIcon from "@assets/Untitled-3_1769513277709.png";
+import logo from "@assets/poorman-roadside808-logo-towing-ewa-beach.png";
+import heroLogo from "@assets/poorman-roadside808-logo-towing-ewa-beach.png";
+import logoIcon from "@assets/poorman808-icon-roadside-assistance-hawaii.png";
 // @ts-ignore
-import heroBg from "@assets/Untitled_1769513277708.mov";
-import truckPhoto1 from "@assets/IMG_5867_1769470651694.jpeg";
-import truckPhoto2 from "@assets/IMG_5870_1769470651694.jpeg";
-import truckPhoto3 from "@assets/IMG_5876_1769470651694.jpeg";
-import truckPhoto4 from "@assets/IMG_5878_1769470651694.jpeg";
-import truckPhoto5 from "@assets/IMG_5869_1769470651694.jpeg";
-import truckPhoto6 from "@assets/IMG_5868_1769470651694.jpeg";
+import heroBg from "@assets/poorman808-tow-truck-hero-video-oahu.mov";
+import truckPhoto1 from "@assets/tow-truck-ewa-beach-oahu-hawaii-flatbed-service.jpeg";
+import truckPhoto2 from "@assets/flatbed-tow-truck-honolulu-h1-freeway.jpeg";
+import truckPhoto3 from "@assets/professional-towing-kapolei-pearl-city-hawaii.jpeg";
+import truckPhoto4 from "@assets/heavy-duty-tow-truck-waipahu-oahu-transport.jpeg";
+import truckPhoto5 from "@assets/emergency-towing-service-west-oahu-night.jpeg";
+import truckPhoto6 from "@assets/poorman808-tow-truck-24-hour-towing-oahu.jpeg";
 
 const gallery1 = truckPhoto1;
 const gallery2 = truckPhoto2;
@@ -174,7 +174,7 @@ export default function Home() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
             >
-              <img src={heroLogo} alt="Poorman Roadside808 LLC Logo - 24/7 Towing and Roadside Assistance Ewa Beach Oahu Hawaii" title="Poorman Roadside808 LLC - Call (808) 892-0158 for Towing Service" width="300" height="400" className="h-32 w-auto mb-6" data-testid="img-logo" />
+              <img src={heroLogo} alt="Poorman Roadside808 logo - towing Ewa Beach Oahu Hawaii 24/7 roadside assistance emergency tow truck service" title="Poorman Roadside808 - Call (808) 892-0158 Towing Ewa Beach Oahu" width="300" height="400" className="h-32 w-auto mb-6" data-testid="img-logo" />
               
               <div className="bg-red-600 text-white px-4 py-2 rounded-full inline-flex items-center gap-2 mb-4 animate-pulse">
                 <span className="w-2 h-2 bg-white rounded-full" />
@@ -369,10 +369,10 @@ export default function Home() {
               viewport={{ once: true }}
               className="rounded-xl overflow-hidden shadow-lg"
             >
-              <img 
-                src={truckImage} 
-                alt="Poorman Roadside808 white flatbed tow truck ready for 24/7 emergency service in Honolulu Oahu Hawaii"
-                title="Poorman808 Tow Truck - Professional Flatbed Towing Service Hawaii"
+              <img
+                src={truckImage}
+                alt="Poorman808 tow truck 24 hour towing Oahu Hawaii - white flatbed emergency roadside service Ewa Beach Kapolei Pearl City"
+                title="Poorman808 24/7 Tow Truck Oahu - Professional Flatbed Towing Service Ewa Beach Hawaii"
                 loading="lazy"
                 width="992"
                 height="744"
@@ -433,10 +433,10 @@ export default function Home() {
 
           <div className="grid grid-cols-2 gap-4 max-w-3xl mx-auto">
             {[
-              { img: gallery1, alt: "Poorman808 flatbed tow truck in Ewa Beach Hawaii with palm trees - 24/7 towing service Oahu" },
-              { img: gallery2, alt: "Poorman808 tow truck hauling red pickup truck near H1 freeway Honolulu - emergency towing Hawaii" },
-              { img: gallery3, alt: "Poorman808 black flatbed tow truck with Toyota Sienna - professional towing service West Oahu" },
-              { img: gallery4, alt: "Poorman808 heavy duty tow truck transporting shipping container in Kapolei Hawaii" },
+              { img: gallery1, alt: "Tow truck Ewa Beach Oahu Hawaii - Poorman808 flatbed towing service with palm trees 24/7 emergency roadside assistance" },
+              { img: gallery2, alt: "Flatbed tow truck Honolulu H1 freeway Hawaii - Poorman808 emergency towing service hauling pickup truck Oahu" },
+              { img: gallery3, alt: "Professional towing Kapolei Pearl City Hawaii - Poorman808 flatbed tow truck roadside assistance West Oahu" },
+              { img: gallery4, alt: "Heavy duty tow truck Waipahu Oahu Hawaii - Poorman808 transport towing service container hauling" },
             ].map((item, i) => (
               <motion.div
                 key={i}
@@ -601,10 +601,10 @@ export default function Home() {
               viewport={{ once: true }}
               className="rounded-xl overflow-hidden shadow-lg"
             >
-              <img 
-                src={featuredImage} 
-                alt="Poorman Roadside808 tow truck providing 24/7 emergency towing service at night in Ewa Beach Hawaii"
-                title="24/7 Emergency Towing Service - Poorman Roadside808 Ewa Beach Oahu"
+              <img
+                src={featuredImage}
+                alt="Emergency towing service West Oahu night - Poorman808 24/7 roadside assistance Ewa Beach Kapolei Waipahu Hawaii tow truck"
+                title="Emergency Towing West Oahu Night - Poorman808 24/7 Roadside Assistance Hawaii"
                 loading="lazy"
                 width="992"
                 height="744"
@@ -622,7 +622,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
             {/* Brand */}
             <div>
-              <img src={logo} alt="Poorman Roadside808 LLC - Towing Service Ewa Beach Hawaii" title="Poorman Roadside808 LLC" width="240" height="320" className="h-20 w-auto mb-4" />
+              <img src={logo} alt="Poorman Roadside808 towing Ewa Beach Hawaii - 24/7 roadside assistance Oahu tow truck service" title="Poorman Roadside808 - Towing Ewa Beach Oahu Hawaii" width="240" height="320" className="h-20 w-auto mb-4" />
               <p className="text-gray-400 mb-6">
                 Ewa Beach's most trusted roadside assistance service. Fast, friendly, and fairly priced.
               </p>
